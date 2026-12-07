@@ -116,3 +116,19 @@ body[data-project="sso"] .sso-outcome-chain{background:#f3f0e8;color:#171714}.ss
 .ia-flow{gap:0}.ia-flow i{width:28px;height:3px;color:#173f36;background:#173f36}.ia-flow i:after{right:-1px;border-top-width:6px;border-bottom-width:6px;border-left-width:9px}
 .case-arc-grid>i{height:3px;color:#173f36;background:#173f36}.case-arc-grid>i:after{right:-1px;border-top-width:7px;border-bottom-width:7px;border-left-width:11px}.case-arc-grid>.arc-future-line{color:#8c8f8a;background:repeating-linear-gradient(90deg,#8c918d 0 7px,transparent 7px 12px)}
 @media(max-width:800px){.fragment-map{grid-template-columns:1fr;min-height:0;padding-top:22px}.fragment-center{min-height:110px;text-align:center}.fragment-center:after{left:50%;top:100%;width:3px;height:28px}.fragment-branches{height:38px}.fragment-branches:before{left:50%;top:0;height:38px;width:3px}.fragment-destinations{grid-template-columns:1fr}.fragment-destinations>span:last-child{grid-column:auto}.future-path{grid-template-columns:1fr}.future-path>i{width:3px;height:32px}.future-path>i:after{right:50%;top:auto;bottom:-1px;border-top:11px solid currentColor;border-right:7px solid transparent;border-bottom:0;border-left:7px solid transparent}.ia-flow{gap:0}.ia-flow i{width:3px;height:24px}.ia-flow i:after{right:50%;top:auto;bottom:-1px;border-top:9px solid currentColor;border-right:6px solid transparent;border-bottom:0;border-left:6px solid transparent}}
+
+/* Approved Home and About hero palette. */
+.home-hero,.about-hero{--mock-background:#173f36;--mock-fg:#f3f0e8;--mock-title:#f3f0e8;--mock-accent:#f4b4a5;--mock-muted:#d4dfd8;--mock-rule:#9eb5ad;--mock-metric:#f3f0e8;--mock-photo:#f4b4a5;}
+.home-hero,.about-hero{position:relative;isolation:isolate;background-color:var(--mock-background);color:var(--mock-fg)}
+.home-hero::before,.about-hero::before{content:"";position:absolute;inset:0 calc((100% - 100vw)/2);background-color:var(--mock-background);z-index:-1;pointer-events:none}
+.home-hero h1,.about-hero h1{color:var(--mock-title)}
+.home-hero h1 em,.about-hero h1 em{color:var(--mock-accent)}
+.home-hero .eyebrow,.about-hero .eyebrow,.home-intro::after{color:var(--mock-muted)}
+.home-hero .hero-signals{border-color:var(--mock-rule)}
+.home-hero .hero-signals strong{color:var(--mock-metric)}
+.home-hero .home-intro .link{border-color:var(--mock-accent);color:var(--mock-fg)}
+.home-hero .home-intro .link:hover{color:var(--mock-accent)}
+.about-hero .about-photo{box-shadow:14px 14px 0 var(--mock-photo)}
+@media(max-width:800px){.about-hero .about-photo{box-shadow:10px 10px 0 var(--mock-photo)}}
+.home-hero a:focus-visible,.about-hero a:focus-visible{outline-color:#f4b4a5}.home-hero .home-intro::after{color:#f4b4a5}
+.about-hero h1{line-height:.92}
