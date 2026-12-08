@@ -132,3 +132,6 @@ body[data-project="sso"] .sso-outcome-chain{background:#f3f0e8;color:#171714}.ss
 @media(max-width:800px){.about-hero .about-photo{box-shadow:10px 10px 0 var(--mock-photo)}}
 .home-hero a:focus-visible,.about-hero a:focus-visible{outline-color:#f4b4a5}.home-hero .home-intro::after{color:#f4b4a5}
 .about-hero h1{line-height:.92}
+
+/* Keep both watermelon heroes above the global grain overlay; retain texture elsewhere. */
+.home-hero,.about-hero{z-index:100}
