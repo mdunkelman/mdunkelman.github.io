@@ -1,6 +1,6 @@
 window.projectData = {
   devex: {
-    order:"01",eyebrow:"Developer experience",title:"Atlas Developer Portal",dek:"I designed PTC’s first Atlas Developer Portal, turning scattered onboarding resources into one coherent starting point for understanding the platform and getting a team onboarded.",timeframe:"4 months · MVP",role:"Lead Product Designer · Sole designer",team:"Product · TPM · Frontend and backend engineering · Developer leads · Technical writing",hero:"assets/devex/screens/home-post-mvp.webp",
+    order:"01",eyebrow:"Developer experience",title:"Atlas Developer Portal",dek:"I designed PTC’s first Atlas Developer Portal, turning scattered onboarding resources into one coherent starting point for understanding the platform and getting a team onboarded.",timeframe:"4 months · MVP",role:"Lead Product Designer · Sole designer",team:"Product · TPM · Frontend and backend engineering · Developer leads · Technical writing",hero:"assets/devex/screens/home-post-mvp-final.webp",
     challenge:"Developers had no reliable starting point for adopting Atlas. Guidance, requests, ownership, and status were scattered across Jira, Confluence, repositories, and platform experts.",
     outcome:"The portal centralized discovery, documentation, access guidance, and Jira request visibility. New developers gained a clearer entry point, while team leaders gained visibility into onboarding progress.",
     facts:[["Validated with","PM · TPM · Engineering · Content"],["Delivered","Discovery · Docs · Request status"],["Core goal","A clear path to onboarding"]],
