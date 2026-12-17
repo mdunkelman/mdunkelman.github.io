@@ -1,0 +1,3 @@
+.home-project h3 .nw{white-space:nowrap}
+#work .project-list,#independent .project-list{gap:clamp(83px,12.65vh,129px)}
+@media (max-width:800px){#work .project-list,#independent .project-list{gap:83px}}
